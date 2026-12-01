@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paginate stable row indexes while tolerating deleted dataset entries."""
 import csv
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 
 class Server:
@@ -28,8 +28,7 @@ class Server:
             self.__indexed_dataset = dict(enumerate(self.dataset()))
         return self.__indexed_dataset
 
-    def get_hyper_index(self, index: Optional[int] = None,
-                        page_size: int = 10) -> Dict:
+    def get_hyper_index(self, index: int = None, page_size: int = 10) -> Dict:
         """Return surviving rows from an index and the next stable cursor."""
         if index is None:
             index = 0

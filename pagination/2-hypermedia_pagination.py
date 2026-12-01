@@ -28,8 +28,7 @@ class Server:
             self.__dataset = rows[1:]
         return self.__dataset
 
-    def get_page(self, page: int = 1,
-                 page_size: int = 10) -> List[List[str]]:
+    def get_page(self, page: int = 1, page_size: int = 10) -> List[List]:
         """Return one page, or an empty list past the end of the dataset."""
         assert type(page) is int and page > 0
         assert type(page_size) is int and page_size > 0
