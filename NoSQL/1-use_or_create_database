@@ -1,0 +1,2 @@
+// Select the database, creating it when documents are inserted.
+use my_db

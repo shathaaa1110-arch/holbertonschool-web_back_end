@@ -1,0 +1,2 @@
+// Find all documents with the requested school name.
+db.school.find({ name: "Holberton school" });
